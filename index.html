@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Khairat Tour Travel - Umroh & Haji Plus Indonesia</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel (Luxury Display), Plus Jakarta Sans (Clean Modern UI), & Amiri (Islamic Calligraphy Accent) -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,700;1,400&family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Cinzel"', 'serif'],
+                        arabic: ['"Amiri"', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',
+                            goldLight: '#F3E5AB',
+                            goldDark: '#AA8020',
+                            brown: '#5C3A18',
+                            brownDark: '#2E1B09',
+                            cream: '#FDFBF7',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FDFBF7;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #AA8020;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #5C3A18;
+        }
+        /* Subtle Islamic Geometric Pattern Overlay */
+        .bg-islamic-pattern {
+            background-color: #2E1B09;
+            background-image: radial-gradient(#D4AF37 0.75px, transparent 0.75px), radial-gradient(#D4AF37 0.75px, #2E1B09 0.75px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+        }
+        /* Neo-brutalism Linktree card style inspired by the 2nd screenshot */
+        .linktree-card {
+            box-shadow: 0 4px 0 #1A0F05;
+            transition: all 0.2s ease;
+        }
+        .linktree-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 0 #1A0F05;
+        }
+        .linktree-card:active {
+            transform: translateY(2px);
+            box-shadow: 0 1px 0 #1A0F05;
+        }
+    </style>
+</head>
+<body class="bg-brand-cream text-gray-800 font-sans antialiased selection:bg-brand-gold selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-brand-brownDark text-brand-goldLight text-xs sm:text-sm py-2 px-4 text-center border-b border-brand-gold/20">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <span class="flex items-center gap-1.5 mx-auto sm:mx-0">
+                <i class="fa-solid fa-certificate text-brand-gold"></i>
+                <span>PT. AL KHAIRAT TOUR • Resmi Berizin Kemenag RI (PPIU)</span>
+            </span>
+            <div class="hidden md:flex items-center gap-4">
+                <a href="tel:+6281255335077" class="hover:text-white transition flex items-center gap-1">
+                    <i class="fa-brands fa-whatsapp text-green-400"></i> 0812-5533-5077
+                </a>
+                <span>|</span>
+                <span class="text-xs text-gray-300">Samarinda, Kalimantan Timur</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-brand-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo (Custom SVG Palm & Gold Emblem matching IG profile) -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-brand-goldDark via-brand-gold to-yellow-300 p-0.5 shadow-md group-hover:scale-105 transition">
+                        <div class="w-full h-full bg-white rounded-full flex flex-col items-center justify-center relative overflow-hidden">
+                            <!-- Palm Tree SVG -->
+                            <svg class="w-7 h-7 text-brand-goldDark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="32" cy="32" r="28" stroke="#D4AF37" stroke-width="2" stroke-dasharray="4 2"/>
+                                <path d="M32 48V26" stroke="#AA8020" stroke-width="3" stroke-linecap="round"/>
+                                <path d="M32 26C26 20 18 22 15 27" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M32 26C38 20 46 22 49 27" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M32 24C25 16 19 16 16 19" stroke="#AA8020" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M32 24C39 16 45 16 48 19" stroke="#AA8020" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M32 23C32 15 28 12 25 13" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M32 23C32 15 36 12 39 13" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-lg sm:text-xl text-brand-brownDark tracking-wide block leading-none">AL KHAIRAT</span>
+                        <span class="text-[11px] font-semibold tracking-widest text-brand-goldDark uppercase">Tour Travel Umroh & Haji</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#beranda" class="text-sm font-medium text-gray-700 hover:text-brand-goldDark transition">Beranda</a>
+                    <a href="#paket" class="text-sm font-medium text-gray-700 hover:text-brand-goldDark transition">Paket Umroh & Haji</a>
+                    <a href="#fasilitas" class="text-sm font-medium text-gray-700 hover:text-brand-goldDark transition">Fasilitas VIP</a>
+                    <a href="#sosmed" class="text-sm font-medium text-gray-700 hover:text-brand-goldDark transition">Sosmed & Kontak</a>
+                    <a href="#lokasi" class="text-sm font-medium text-gray-700 hover:text-brand-goldDark transition">Kantor Pusat</a>
+                </nav>
+
+                <!-- CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <button onclick="openBookingModal('Umroh Reguler / Konsultasi Paket')" class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-brand-goldDark to-brand-gold hover:from-brand-brown hover:to-brand-brownDark text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-md hover:shadow-lg transition duration-300">
+                        <i class="fa-solid fa-kaaba"></i>
+                        <span>Daftar Sekarang</span>
+                    </button>
+                    <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-xl text-brand-brownDark hover:bg-brand-gold/10 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 pt-2 pb-5 space-y-2 shadow-xl">
+            <a href="#beranda" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-800 hover:bg-brand-cream hover:text-brand-goldDark">Beranda</a>
+            <a href="#paket" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-800 hover:bg-brand-cream hover:text-brand-goldDark">Paket Umroh & Haji</a>
+            <a href="#fasilitas" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-800 hover:bg-brand-cream hover:text-brand-goldDark">Fasilitas VIP</a>
+            <a href="#sosmed" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-800 hover:bg-brand-cream hover:text-brand-goldDark">Sosmed & Link Resmi</a>
+            <a href="#lokasi" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-800 hover:bg-brand-cream hover:text-brand-goldDark">Kantor Pusat</a>
+            <div class="pt-2">
+                <button onclick="openBookingModal('Umroh Pilihan')" class="w-full flex justify-center items-center gap-2 bg-gradient-to-r from-brand-goldDark to-brand-gold text-white font-semibold py-3 rounded-xl shadow">
+                    <i class="fa-solid fa-kaaba"></i> Booking Seat Umroh
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="beranda" class="relative overflow-hidden bg-brand-brownDark text-white">
+        <!-- Background Image with Dark Warm Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=1920&q=80" 
+                 onerror="this.src='https://placehold.co/1920x1080/2E1B09/D4AF37?text=Masjidil+Haram+Al+Khairat+Tour'"
+                 alt="Masjidil Haram Makkah" 
+                 class="w-full h-full object-cover opacity-35">
+            <div class="absolute inset-0 bg-gradient-to-r from-brand-brownDark via-brand-brownDark/90 to-brand-brown/60"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-gold/20 border border-brand-gold/40 text-brand-goldLight text-xs sm:text-sm font-medium tracking-wide">
+                        <span class="w-2 h-2 rounded-full bg-brand-gold animate-ping"></span>
+                        <span class="font-arabic italic text-base text-brand-gold mr-1">Labbaik Allahumma Labbaik</span> • Lebih Nyaman Menuju Baitullah
+                    </div>
+                    
+                    <h1 class="font-display text-3xl sm:text-5xl lg:text-[54px] font-bold leading-[1.15] tracking-tight text-white">
+                        Wujudkan Niat Suci <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-goldLight via-brand-gold to-yellow-500">Umroh & Haji Plus</span> Penuh Berkah
+                    </h1>
+                    
+                    <p class="text-gray-200 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
+                        Bersama <strong class="text-white font-semibold">PT. Al Khairat Tour Travel</strong>, nikmati pelayanan VIP berizin resmi Kemenag RI, bimbingan manasik sesuai sunnah, fasilitas eksklusif mobil GMC, serta hotel dekat pelataran Masjidil Haram & Masjid Nabawi.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#paket" class="w-full sm:w-auto px-8 py-4 rounded-full bg-gradient-to-r from-brand-gold to-brand-goldDark hover:from-yellow-500 hover:to-brand-gold text-brand-brownDark font-bold text-base shadow-xl shadow-brand-gold/20 transition transform hover:-translate-y-0.5 text-center">
+                            Lihat Pilihan Paket 2026
+                        </a>
+                        <button onclick="toggleChatWidget(true)" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white font-semibold text-base flex items-center justify-center gap-2 transition">
+                            <i class="fa-solid fa-comments text-brand-gold"></i>
+                            Konsultasi Gratis
+                        </button>
+                    </div>
+
+                    <!-- Trust Metrics matching IG credibility -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-bold text-brand-gold">100%</p>
+                            <p class="text-xs text-gray-300">Pasti Berangkat & Berizin</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-bold text-brand-gold">VIP</p>
+                            <p class="text-xs text-gray-300">Fasilitas GMC & Hotel Dekat</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-bold text-brand-gold">3.7K+</p>
+                            <p class="text-xs text-gray-300">Komunitas Jama'ah Aktif</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Card: Quick Official Profile Card (Inspired by IG & Linktree) -->
+                <div class="lg:col-span-5">
+                    <div class="bg-gradient-to-b from-[#6B441E] to-[#3B220B] p-6 sm:p-8 rounded-3xl border-2 border-brand-gold/50 shadow-2xl relative">
+                        <div class="absolute -top-4 right-6 bg-brand-gold text-brand-brownDark text-xs font-bold px-3 py-1 rounded-full shadow">
+                            OFFICIAL PORTAL
+                        </div>
+
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-16 h-16 rounded-full bg-white p-1 border-2 border-brand-gold shrink-0 flex items-center justify-center">
+                                <i class="fa-solid fa-kaaba text-2xl text-brand-goldDark"></i>
+                            </div>
+                            <div>
+                                <h2 class="text-lg font-bold text-white">Al Khairat Tour Travel</h2>
+                                <p class="text-xs text-brand-goldLight">Umroh • Haji Plus • Wisata Halal</p>
+                                <p class="text-xs text-gray-300 mt-0.5"><i class="fa-solid fa-location-dot text-brand-gold mr-1"></i> Samarinda, Kalimantan Timur</p>
+                            </div>
+                        </div>
+
+                        <!-- Quick Action Links (Matching Linktree Screenshot) -->
+                        <div class="space-y-3">
+                            <a href="https://wa.me/6281255335077?text=Assalamu'alaikum%20Admin%20Al%20Khairat%20Tour,%20saya%20ingin%20konsultasi%20paket%20Umroh%20/%20Haji." target="_blank" 
+                               class="linktree-card flex items-center justify-between bg-white text-gray-900 px-4 py-3.5 rounded-2xl font-semibold text-sm">
+                                <span class="flex items-center gap-3">
+                                    <i class="fa-brands fa-whatsapp text-xl text-green-600"></i>
+                                    <span>Contact Admin (0812-5533-5077)</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400"></i>
+                            </a>
+
+                            <a href="https://www.instagram.com/alkhairattour" target="_blank" 
+                               class="linktree-card flex items-center justify-between bg-white text-gray-900 px-4 py-3.5 rounded-2xl font-semibold text-sm">
+                                <span class="flex items-center gap-3">
+                                    <i class="fa-brands fa-instagram text-xl text-pink-600"></i>
+                                    <span>@alkhairattour (Instagram)</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400"></i>
+                            </a>
+
+                            <a href="https://www.tiktok.com/@alkhairattour" target="_blank" 
+                               class="linktree-card flex items-center justify-between bg-white text-gray-900 px-4 py-3.5 rounded-2xl font-semibold text-sm">
+                                <span class="flex items-center gap-3">
+                                    <i class="fa-brands fa-tiktok text-xl text-black"></i>
+                                    <span>@alkhairattour (TikTok)</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400"></i>
+                            </a>
+
+                            <a href="https://www.youtube.com/@Alkhairat.7Wisata" target="_blank" 
+                               class="linktree-card flex items-center justify-between bg-white text-gray-900 px-4 py-3.5 rounded-2xl font-semibold text-sm">
+                                <span class="flex items-center gap-3">
+                                    <i class="fa-brands fa-youtube text-xl text-red-600"></i>
+                                    <span>Alkhairat.7Wisata (YouTube)</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEUNGGULAN & FASILITAS VIP (Sesuai Postingan IG: Mobil GMC, Perlengkapan Eksklusif, Pembimbing) -->
+    <section id="fasilitas" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-brand-goldDark font-bold tracking-wider uppercase text-xs">Pelayanan Terbaik Untuk Tamu Allah</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-brownDark mt-2">Fasilitas Eksklusif Al Khairat Tour</h2>
+                <p class="text-gray-600 mt-3 text-sm sm:text-base">Kami memastikan kenyamanan ibadah Anda sejak dari tanah air hingga kembali ke kampung halaman.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Feature 1 -->
+                <div class="p-6 rounded-2xl bg-brand-cream border border-brand-gold/25 hover:border-brand-gold transition shadow-sm hover:shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-brand-brownDark text-brand-gold flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-car-side"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-brand-brownDark mb-2">Fasilitas Mobil GMC VIP</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Layanan transportasi darat premium armada GMC yang nyaman dan lega selama perjalanan di Tanah Suci.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="p-6 rounded-2xl bg-brand-cream border border-brand-gold/25 hover:border-brand-gold transition shadow-sm hover:shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-brand-brownDark text-brand-gold flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-suitcase-rolling"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-brand-brownDark mb-2">Perlengkapan Premium</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Koper hardcase elegan, kain ihram/mukena eksklusif, tas paspor, syal, dan buku panduan manasik lengkap.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="p-6 rounded-2xl bg-brand-cream border border-brand-gold/25 hover:border-brand-gold transition shadow-sm hover:shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-brand-brownDark text-brand-gold flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-hotel"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-brand-brownDark mb-2">Hotel Dekat Pelataran</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Akomodasi hotel bintang 4 & 5 yang sangat dekat dengan Masjidil Haram & Masjid Nabawi memudahkan shalat 5 waktu.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="p-6 rounded-2xl bg-brand-cream border border-brand-gold/25 hover:border-brand-gold transition shadow-sm hover:shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-brand-brownDark text-brand-gold flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-brand-brownDark mb-2">Muthawif & Tokoh Ulama</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Dibimbing langsung oleh Ustadz & Muthawif berpengalaman sesuai tuntunan Al-Qur'an dan As-Sunnah.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KATALOG PAKET UMROH & HAJI PLUS -->
+    <section id="paket" class="py-16 sm:py-24 bg-brand-cream border-t border-brand-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-brand-goldDark font-bold tracking-wider uppercase text-xs">Jadwal Keberangkatan 2026</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-brownDark mt-1">Pilihan Paket Ibadah</h2>
+                </div>
+                
+                <!-- Filter Tabs -->
+                <div class="flex flex-wrap gap-2" id="package-filters">
+                    <button onclick="filterPackages('all')" class="filter-btn active px-4 py-2 rounded-full text-sm font-semibold bg-brand-brownDark text-white transition">Semua Paket</button>
+                    <button onclick="filterPackages('umroh')" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-gray-700 border border-gray-200 hover:border-brand-gold transition">Umroh Reguler & Spesial</button>
+                    <button onclick="filterPackages('plus')" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-gray-700 border border-gray-200 hover:border-brand-gold transition">Umroh + Turki / Ramadhan</button>
+                    <button onclick="filterPackages('haji')" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-gray-700 border border-gray-200 hover:border-brand-gold transition">Haji Plus</button>
+                </div>
+            </div>
+
+            <!-- Package Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="packages-grid">
+                
+                <!-- Package 2: Umroh + Turki (Sesuai Highlight IG "23 Jul 26") -->
+                <div class="package-card bg-white rounded-3xl overflow-hidden shadow-lg border border-brand-gold/20 flex flex-col justify-between transition hover:-translate-y-1" data-category="plus">
+                    <div>
+                        <div class="relative h-56">
+                            <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x500/2E1B09/D4AF37?text=Umroh+Plus+Turki+Istanbul'"
+                                 alt="Umroh Plus Turki" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4 bg-red-700 text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow flex items-center gap-1.5">
+                                <i class="fa-solid fa-earth-asia"></i> UMROH + TURKI • 15 HARI
+                            </div>
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+                                <span class="text-white/90 text-xs flex items-center gap-1.5">
+                                    <i class="fa-regular fa-calendar text-brand-gold"></i> Keberangkatan Sep / Okt / Nov 2026
+                                </span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl text-brand-brownDark mb-2">Umroh Spesial Penuh Berkah</h3>
+                            <p class="text-xs text-gray-500 mb-4">Program umroh nyaman dengan bimbingan intensif dan fasilitas hotel dekat Masjid.</p>
+                            
+                            <ul class="space-y-2.5 text-sm text-gray-700 mb-6">
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-plane-departure text-brand-goldDark w-4"></i> Pesawat Direct / Nyaman</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-hotel text-brand-goldDark w-4"></i> Hotel Makkah & Madinah ★4/★5</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-utensils text-brand-goldDark w-4"></i> Makan 3x Sehari Menu Indonesia</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-suitcase text-brand-goldDark w-4"></i> Free Perlengkapan & Air Zamzam 5L</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-4 border-t border-gray-100 bg-gray-50/50">
+                        <div class="flex items-baseline justify-between mb-4">
+                            <div>
+                                <span class="text-xs text-gray-500 block">Mulai dari (Quad)</span>
+                                <span class="text-2xl font-bold text-brand-brownDark">Rp 32.500.000</span>
+                            </div>
+                            <span class="text-xs font-semibold text-green-700 bg-green-100 px-2.5 py-1 rounded-full">Seat Tersedia</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <button onclick="openBookingModal('Umroh Spesial Penuh Berkah (12 Hari)')" class="bg-gradient-to-r from-brand-goldDark to-brand-gold hover:from-brand-brown hover:to-brand-brownDark text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition text-center shadow">
+                                Pesan Sekarang
+                            </button>
+                            <button onclick="askPackageInChat('Umroh Spesial Penuh Berkah')" class="bg-white border border-brand-goldDark text-brand-brownDark hover:bg-brand-cream font-semibold py-2.5 px-4 rounded-xl text-sm transition text-center">
+                                Tanya Detail
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 2: Umroh + Turki (Sesuai Highlight IG "23 Jul 26 🇹🇷") -->
+                <div class="package-card bg-white rounded-3xl overflow-hidden shadow-lg border border-brand-gold/20 flex flex-col justify-between transition hover:-translate-y-1" data-category="plus">
+                    <div>
+                        <div class="relative h-56">
+                            <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x500/2E1B09/D4AF37?text=Umroh+Plus+Turki+Istanbul'"
+                                 alt="Umroh Plus Turki" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4 bg-red-700 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow">
+                                UMROH + TURKI 🇹🇷 • 15 HARI
+                            </div>
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+                                <span class="text-white/90 text-xs flex items-center gap-1.5">
+                                    <i class="fa-regular fa-calendar text-brand-gold"></i> Makkah • Madinah • Istanbul • Bursa
+                                </span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl text-brand-brownDark mb-2">Umroh Plus Wisata Halal Turki</h3>
+                            <p class="text-xs text-gray-500 mb-4">Ibadah khusyuk di dua Tanah Suci dilanjutkan napak tilas kejayaan Islam di Turki.</p>
+                            
+                            <ul class="space-y-2.5 text-sm text-gray-700 mb-6">
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-plane text-brand-goldDark w-4"></i> Turkish Airlines / Setaraf</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-mosque text-brand-goldDark w-4"></i> Hagia Sophia, Blue Mosque & Bosphorus</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-hotel text-brand-goldDark w-4"></i> Hotel Bintang 5 di Turki & Haramain</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-shield-halved text-brand-goldDark w-4"></i> Asuransi Perjalanan & Visa Lengkap</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-4 border-t border-gray-100 bg-gray-50/50">
+                        <div class="flex items-baseline justify-between mb-4">
+                            <div>
+                                <span class="text-xs text-gray-500 block">Mulai dari (Quad)</span>
+                                <span class="text-2xl font-bold text-brand-brownDark">Rp 41.900.000</span>
+                            </div>
+                            <span class="text-xs font-semibold text-amber-700 bg-amber-100 px-2.5 py-1 rounded-full">Terbatas</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <button onclick="openBookingModal('Umroh Plus Wisata Halal Turki (15 Hari)')" class="bg-gradient-to-r from-brand-goldDark to-brand-gold hover:from-brand-brown hover:to-brand-brownDark text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition text-center shadow">
+                                Pesan Sekarang
+                            </button>
+                            <button onclick="askPackageInChat('Umroh Plus Wisata Halal Turki')" class="bg-white border border-brand-goldDark text-brand-brownDark hover:bg-brand-cream font-semibold py-2.5 px-4 rounded-xl text-sm transition text-center">
+                                Tanya Detail
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 3: Umroh Ramadhan & Haji Plus (Sesuai Postingan IG "Umroh Ramadhan 2026") -->
+                <div class="package-card bg-white rounded-3xl overflow-hidden shadow-lg border border-brand-gold/20 flex flex-col justify-between transition hover:-translate-y-1" data-category="haji">
+                    <div>
+                        <div class="relative h-56">
+                            <img src="https://images.unsplash.com/photo-1542816417-0983c9c9ad53?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x500/5C3A18/D4AF37?text=Haji+Plus+Kuota+Resmi'"
+                                 alt="Haji Plus Resmi" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4 bg-brand-gold text-brand-brownDark text-xs font-bold px-3 py-1.5 rounded-full shadow">
+                                KUOTA RESMI • HAJI PLUS
+                            </div>
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+                                <span class="text-white/90 text-xs flex items-center gap-1.5">
+                                    <i class="fa-solid fa-star text-brand-gold"></i> Maktab VIP & Fasilitas Eksklusif
+                                </span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl text-brand-brownDark mb-2">Haji Plus Resmi Kemenag RI</h3>
+                            <p class="text-xs text-gray-500 mb-4">Masa tunggu lebih singkat dengan fasilitas tenda Arafah-Mina ber-AC & hotel ring 1.</p>
+                            
+                            <ul class="space-y-2.5 text-sm text-gray-700 mb-6">
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-file-signature text-brand-goldDark w-4"></i> Nomor Porsi Resmi Kemenag RI</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-hotel text-brand-goldDark w-4"></i> Hotel Bintang 5 Pelataran Haram</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-campground text-brand-goldDark w-4"></i> Tenda VIP Arafah & Mina</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-user-doctor text-brand-goldDark w-4"></i> Pendampingan Dokter & Pembimbing</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-4 border-t border-gray-100 bg-gray-50/50">
+                        <div class="flex items-baseline justify-between mb-4">
+                            <div>
+                                <span class="text-xs text-gray-500 block">DP Porsi Mulai</span>
+                                <span class="text-2xl font-bold text-brand-brownDark">USD 4.500</span>
+                            </div>
+                            <span class="text-xs font-semibold text-blue-700 bg-blue-100 px-2.5 py-1 rounded-full">Resmi PIHK</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <button onclick="openBookingModal('Pendaftaran Haji Plus Resmi')" class="bg-gradient-to-r from-brand-goldDark to-brand-gold hover:from-brand-brown hover:to-brand-brownDark text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition text-center shadow">
+                                Daftar Porsi
+                            </button>
+                            <button onclick="askPackageInChat('Haji Plus Resmi Kemenag RI')" class="bg-white border border-brand-goldDark text-brand-brownDark hover:bg-brand-cream font-semibold py-2.5 px-4 rounded-xl text-sm transition text-center">
+                                Konsultasi
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 4: Umroh Ramadhan Full Berkah -->
+                <div class="package-card bg-white rounded-3xl overflow-hidden shadow-lg border border-brand-gold/20 flex flex-col justify-between transition hover:-translate-y-1" data-category="plus">
+                    <div>
+                        <div class="relative h-56">
+                            <img src="https://images.unsplash.com/photo-1580418827493-f2b22c0a76cb?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x500/2E1B09/F3E5AB?text=Umroh+Ramadhan+2026'"
+                                 alt="Umroh Ramadhan" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4 bg-emerald-800 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow">
+                                SPESIAL RAMADHAN • 16 HARI
+                            </div>
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+                                <span class="text-white/90 text-xs flex items-center gap-1.5">
+                                    <i class="fa-solid fa-moon text-brand-gold"></i> Pahala Setara Haji Bersama Rasulullah ﷺ
+                                </span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl text-brand-brownDark mb-2">Umroh Awal / Lailatul Qadar</h3>
+                            <p class="text-xs text-gray-500 mb-4">Rasakan syahdunya sahur, berbuka puasa, dan tarawih langsung di Masjidil Haram.</p>
+                            
+                            <ul class="space-y-2.5 text-sm text-gray-700 mb-6">
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-bowl-food text-brand-goldDark w-4"></i> Paket Sahur & Iftar Menu Nusantara</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-hotel text-brand-goldDark w-4"></i> Hotel Dekat (Akses Mudah I'tikaf)</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-bus text-brand-goldDark w-4"></i> Ziarah Kota Makkah & Madinah</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-book-quran text-brand-goldDark w-4"></i> Kajian Rutin Selama Ramadhan</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-4 border-t border-gray-100 bg-gray-50/50">
+                        <div class="flex items-baseline justify-between mb-4">
+                            <div>
+                                <span class="text-xs text-gray-500 block">Mulai dari (Quad)</span>
+                                <span class="text-2xl font-bold text-brand-brownDark">Rp 38.500.000</span>
+                            </div>
+                            <span class="text-xs font-semibold text-green-700 bg-green-100 px-2.5 py-1 rounded-full">Booking Dibuka</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <button onclick="openBookingModal('Umroh Spesial Ramadhan')" class="bg-gradient-to-r from-brand-goldDark to-brand-gold hover:from-brand-brown hover:to-brand-brownDark text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition text-center shadow">
+                                Pesan Sekarang
+                            </button>
+                            <button onclick="askPackageInChat('Umroh Spesial Ramadhan')" class="bg-white border border-brand-goldDark text-brand-brownDark hover:bg-brand-cream font-semibold py-2.5 px-4 rounded-xl text-sm transition text-center">
+                                Tanya Detail
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 5: Umroh Private Keluarga / VIP GMC -->
+                <div class="package-card bg-white rounded-3xl overflow-hidden shadow-lg border border-brand-gold/20 flex flex-col justify-between transition hover:-translate-y-1" data-category="umroh">
+                    <div>
+                        <div class="relative h-56">
+                            <img src="https://images.unsplash.com/photo-1519817650390-64a93db51149?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x500/3B220B/D4AF37?text=Umroh+Private+VIP+GMC'"
+                                 alt="Umroh Private VIP" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4 bg-brand-brownDark text-brand-gold text-xs font-bold px-3 py-1.5 rounded-full shadow">
+                                PRIVATE VIP • FLEKSIBEL
+                            </div>
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+                                <span class="text-white/90 text-xs flex items-center gap-1.5">
+                                    <i class="fa-solid fa-car text-brand-gold"></i> Full Transportasi Mobil GMC & Kereta Cepat
+                                </span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl text-brand-brownDark mb-2">Umroh Private Keluarga VIP</h3>
+                            <p class="text-xs text-gray-500 mb-4">Jadwal keberangkatan fleksibel khusus keluarga Anda dengan pelayanan eksklusif.</p>
+                            
+                            <ul class="space-y-2.5 text-sm text-gray-700 mb-6">
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-car-side text-brand-goldDark w-4"></i> Private Car GMC Yukon / Suburban</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-train text-brand-goldDark w-4"></i> Tiket Kereta Cepat Haramain</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-hotel text-brand-goldDark w-4"></i> Hotel Bintang 5 View Ka'bah</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-user-check text-brand-goldDark w-4"></i> 1 Muthawif Khusus Keluarga</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-4 border-t border-gray-100 bg-gray-50/50">
+                        <div class="flex items-baseline justify-between mb-4">
+                            <div>
+                                <span class="text-xs text-gray-500 block">Custom Paket</span>
+                                <span class="text-2xl font-bold text-brand-brownDark">Hubungi Admin</span>
+                            </div>
+                            <span class="text-xs font-semibold text-purple-700 bg-purple-100 px-2.5 py-1 rounded-full">VIP Service</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <button onclick="openBookingModal('Umroh Private Keluarga VIP (GMC)')" class="bg-gradient-to-r from-brand-goldDark to-brand-gold hover:from-brand-brown hover:to-brand-brownDark text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition text-center shadow">
+                                Request Paket
+                            </button>
+                            <button onclick="askPackageInChat('Umroh Private Keluarga VIP')" class="bg-white border border-brand-goldDark text-brand-brownDark hover:bg-brand-cream font-semibold py-2.5 px-4 rounded-xl text-sm transition text-center">
+                                Konsultasi
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 6: Umroh Januari / Awal Tahun -->
+                <div class="package-card bg-white rounded-3xl overflow-hidden shadow-lg border border-brand-gold/20 flex flex-col justify-between transition hover:-translate-y-1" data-category="umroh">
+                    <div>
+                        <div class="relative h-56">
+                            <img src="https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x500/5C3A18/F3E5AB?text=Umroh+Musim+Sejuk'"
+                                 alt="Umroh Awal Tahun" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4 bg-brand-brownDark text-brand-gold text-xs font-bold px-3 py-1.5 rounded-full shadow">
+                                MUSIM SEJUK • 9 HARI
+                            </div>
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+                                <span class="text-white/90 text-xs flex items-center gap-1.5">
+                                    <i class="fa-solid fa-snowflake text-brand-gold"></i> Cuaca Sejuk & Nyaman untuk Lansia
+                                </span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl text-brand-brownDark mb-2">Umroh Awal Tahun & Musim Sejuk</h3>
+                            <p class="text-xs text-gray-500 mb-4">Sangat direkomendasikan untuk perjalanan bersama orang tua karena cuaca Arab Saudi yang sejuk.</p>
+                            
+                            <ul class="space-y-2.5 text-sm text-gray-700 mb-6">
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-wheelchair text-brand-goldDark w-4"></i> Ramah Lansia & Pendampingan</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-hotel text-brand-goldDark w-4"></i> Hotel Dekat Tanpa Tanjakan</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-bus text-brand-goldDark w-4"></i> Bus Eksekutif AC Terbaru</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-camera text-brand-goldDark w-4"></i> Dokumentasi Foto & Video Jama'ah</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-4 border-t border-gray-100 bg-gray-50/50">
+                        <div class="flex items-baseline justify-between mb-4">
+                            <div>
+                                <span class="text-xs text-gray-500 block">Mulai dari (Quad)</span>
+                                <span class="text-2xl font-bold text-brand-brownDark">Rp 29.900.000</span>
+                            </div>
+                            <span class="text-xs font-semibold text-green-700 bg-green-100 px-2.5 py-1 rounded-full">Promo Seat</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <button onclick="openBookingModal('Umroh Awal Tahun & Musim Sejuk (9 Hari)')" class="bg-gradient-to-r from-brand-goldDark to-brand-gold hover:from-brand-brown hover:to-brand-brownDark text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition text-center shadow">
+                                Pesan Sekarang
+                            </button>
+                            <button onclick="askPackageInChat('Umroh Awal Tahun & Musim Sejuk')" class="bg-white border border-brand-goldDark text-brand-brownDark hover:bg-brand-cream font-semibold py-2.5 px-4 rounded-xl text-sm transition text-center">
+                                Tanya Detail
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SOSIAL MEDIA & LINK RESMI SECTION (Mengadaptasi Tema Cokelat Emas Linktree Al Khairat) -->
+    <section id="sosmed" class="py-16 sm:py-24 bg-gradient-to-b from-[#784B1E] via-[#5C3A18] to-[#2E1B09] text-white relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-12">
+                <div class="w-20 h-20 mx-auto rounded-full bg-white p-1 border-4 border-brand-gold shadow-xl flex items-center justify-center mb-4">
+                    <svg class="w-12 h-12 text-brand-goldDark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="32" cy="32" r="28" stroke="#D4AF37" stroke-width="2.5"/>
+                        <path d="M32 48V26" stroke="#AA8020" stroke-width="3.5" stroke-linecap="round"/>
+                        <path d="M32 26C26 20 18 22 15 27" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M32 26C38 20 46 22 49 27" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M32 24C25 16 19 16 16 19" stroke="#AA8020" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M32 24C39 16 45 16 48 19" stroke="#AA8020" stroke-width="2.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">@alkhairattour</h2>
+                <p class="text-brand-goldLight text-sm sm:text-base mt-1">Al Khairat Tour Travel Umroh Haji Indonesia</p>
+                <p class="text-gray-300 text-xs sm:text-sm mt-2 max-w-lg mx-auto">
+                    Ikuti dokumentasi keberangkatan jama'ah, jadwal manasik, dan promo umroh terbaru melalui kanal resmi kami:
+                </p>
+            </div>
+
+            <!-- Linktree Style Interactive Buttons -->
+            <div class="space-y-4 max-w-xl mx-auto">
+                <!-- WhatsApp Admin -->
+                <a href="https://wa.me/6281255335077?text=Assalamu'alaikum%20Admin%20Al%20Khairat%20Tour,%20saya%20ingin%20bertanya%20seputar%20paket%20Umroh%20/%20Haji." target="_blank"
+                   class="linktree-card flex items-center justify-between bg-white text-gray-900 px-6 py-4 rounded-2xl font-bold text-base">
+                    <div class="w-8 flex justify-center">
+                        <i class="fa-brands fa-whatsapp text-2xl text-green-600"></i>
+                    </div>
+                    <div class="text-center">
+                        <span class="block">Contact Admin</span>
+                        <span class="text-xs font-normal text-gray-500">0812-5533-5077 (Fast Response)</span>
+                    </div>
+                    <div class="w-8 flex justify-end text-gray-400">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>
+                </a>
+
+                <!-- YouTube -->
+                <a href="https://www.youtube.com/@Alkhairat.7Wisata" target="_blank"
+                   class="linktree-card flex items-center justify-between bg-white text-gray-900 px-6 py-4 rounded-2xl font-bold text-base">
+                    <div class="w-8 flex justify-center">
+                        <i class="fa-brands fa-youtube text-2xl text-red-600"></i>
+                    </div>
+                    <div class="text-center">
+                        <span class="block">Alkhairat.7Wisata</span>
+                        <span class="text-xs font-normal text-gray-500">Channel YouTube Dokumentasi & Kajian</span>
+                    </div>
+                    <div class="w-8 flex justify-end text-gray-400">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/alkhairattour" target="_blank"
+                   class="linktree-card flex items-center justify-between bg-white text-gray-900 px-6 py-4 rounded-2xl font-bold text-base">
+                    <div class="w-8 flex justify-center">
+                        <i class="fa-brands fa-instagram text-2xl text-pink-600"></i>
+                    </div>
+                    <div class="text-center">
+                        <span class="block">alkhairattour</span>
+                        <span class="text-xs font-normal text-gray-500">Instagram Resmi • 3.750+ Pengikut</span>
+                    </div>
+                    <div class="w-8 flex justify-end text-gray-400">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>
+                </a>
+
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/@alkhairattour" target="_blank"
+                   class="linktree-card flex items-center justify-between bg-white text-gray-900 px-6 py-4 rounded-2xl font-bold text-base">
+                    <div class="w-8 flex justify-center">
+                        <i class="fa-brands fa-tiktok text-2xl text-black"></i>
+                    </div>
+                    <div class="text-center">
+                        <span class="block">alkhairattour</span>
+                        <span class="text-xs font-normal text-gray-500">TikTok Edukasi & Vlog Perjalanan Umroh</span>
+                    </div>
+                    <div class="w-8 flex justify-end text-gray-400">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>
+                </a>
+
+                <!-- Direct Online Booking Trigger -->
+                <button onclick="openBookingModal('Pendaftaran Online via Web')"
+                   class="w-full linktree-card flex items-center justify-between bg-gradient-to-r from-brand-gold to-yellow-400 text-brand-brownDark px-6 py-4 rounded-2xl font-bold text-base">
+                    <div class="w-8 flex justify-center">
+                        <i class="fa-solid fa-file-pen text-xl"></i>
+                    </div>
+                    <div class="text-center">
+                        <span class="block">Formulir Pemesanan Seat Online</span>
+                        <span class="text-xs font-medium text-brand-brownDark/80">Isi Data & Terhubung Langsung ke Admin</span>
+                    </div>
+                    <div class="w-8 flex justify-end text-brand-brownDark/60">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOKASI KANTOR PUSAT SECTION (Sesuai Alamat di Gambar: Jl. Lambung Mangkurat No. 29, Pelita, Samarinda) -->
+    <section id="lokasi" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-brand-cream rounded-3xl border border-brand-gold/30 overflow-hidden shadow-xl">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    <div class="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-center">
+                        <span class="inline-flex items-center gap-1.5 text-brand-goldDark font-bold text-xs uppercase tracking-wider mb-2">
+                            <i class="fa-solid fa-building"></i> Kunjungi Kantor Kami
+                        </span>
+                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-brand-brownDark mb-4">
+                            Kantor Pusat Al Khairat Tour Travel
+                        </h2>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                            Silakan datang langsung ke kantor kami untuk silaturahmi, konsultasi tatap muka, pengurusan dokumen paspor/vaksin, maupun pengambilan perlengkapan umroh.
+                        </p>
+
+                        <div class="space-y-4 text-sm">
+                            <div class="flex items-start gap-3">
+                                <div class="w-9 h-9 rounded-full bg-brand-gold/20 text-brand-brownDark flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <strong class="block text-gray-900">Alamat Kantor Pusat:</strong>
+                                    <span class="text-gray-600">Jl. Lambung Mangkurat No. 29, Kel. Pelita, Kec. Samarinda Ilir, Kota Samarinda, Kalimantan Timur</span>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <div class="w-9 h-9 rounded-full bg-brand-gold/20 text-brand-brownDark flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-phone-volume"></i>
+                                </div>
+                                <div>
+                                    <strong class="block text-gray-900">Hotline / WhatsApp Resmi:</strong>
+                                    <span class="text-gray-600">0812-5533-5077</span>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <div class="w-9 h-9 rounded-full bg-brand-gold/20 text-brand-brownDark flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-regular fa-clock"></i>
+                                </div>
+                                <div>
+                                    <strong class="block text-gray-900">Jam Operasional:</strong>
+                                    <span class="text-gray-600">Senin – Sabtu: 08.30 – 17.00 WITA</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 flex flex-wrap gap-3">
+                            <a href="https://www.google.com/maps/search/?api=1&query=Jl.+Lambung+Mangkurat+No.+29+Pelita+Samarinda" target="_blank" 
+                               class="inline-flex items-center gap-2 bg-brand-brownDark hover:bg-brand-brown text-white font-semibold px-6 py-3 rounded-xl text-sm transition shadow">
+                                <i class="fa-solid fa-map-location-dot text-brand-gold"></i>
+                                Buka di Google Maps
+                            </a>
+                            <button onclick="copyPhoneNumber()" class="inline-flex items-center gap-2 bg-white border border-gray-300 hover:border-brand-goldDark text-gray-800 font-semibold px-5 py-3 rounded-xl text-sm transition">
+                                <i class="fa-regular fa-copy"></i>
+                                Salin No. HP
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Embedded Interactive Map -->
+                    <div class="lg:col-span-7 min-h-[350px] bg-gray-200 relative">
+                        <iframe 
+                            title="Lokasi Kantor Pusat Al Khairat Tour Travel"
+                            class="w-full h-full min-h-[380px] border-0"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            src="https://maps.google.com/maps?q=Jl.%20Lambung%20Mangkurat%20No.%2029,%20Pelita,%20Samarinda&t=&z=16&ie=UTF8&iwloc=&output=embed">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-brownDark text-gray-300 border-t border-brand-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/10">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-brand-gold flex items-center justify-center text-brand-brownDark font-bold">
+                            <i class="fa-solid fa-kaaba"></i>
+                        </div>
+                        <div>
+                            <span class="font-display font-bold text-lg text-white block leading-none">AL KHAIRAT TOUR</span>
+                            <span class="text-[11px] text-brand-gold">PT. AL KHAIRAT TOUR TRAVEL</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        Penyelenggara Perjalanan Ibadah Umroh (PPIU) dan Haji Plus berizin resmi Kementerian Agama RI. Melayani tamu Allah dengan amanah, profesional, dan penuh kekeluargaan.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Tautan Cepat</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#beranda" class="hover:text-brand-gold transition">Beranda Utama</a></li>
+                        <li><a href="#paket" class="hover:text-brand-gold transition">Katalog Paket Umroh & Haji</a></li>
+                        <li><a href="#fasilitas" class="hover:text-brand-gold transition">Fasilitas VIP GMC</a></li>
+                        <li><a href="#sosmed" class="hover:text-brand-gold transition">Akun Sosial Media Resmi</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Terhubung Dengan Kami</h4>
+                    <div class="flex items-center gap-3 mb-4">
+                        <a href="https://wa.me/6281255335077" target="_blank" class="w-10 h-10 rounded-full bg-white/10 hover:bg-green-600 text-white flex items-center justify-center transition" title="WhatsApp">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                        </a>
+                        <a href="https://www.instagram.com/alkhairattour" target="_blank" class="w-10 h-10 rounded-full bg-white/10 hover:bg-pink-600 text-white flex items-center justify-center transition" title="Instagram">
+                            <i class="fa-brands fa-instagram text-lg"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@alkhairattour" target="_blank" class="w-10 h-10 rounded-full bg-white/10 hover:bg-black text-white flex items-center justify-center transition" title="TikTok">
+                            <i class="fa-brands fa-tiktok text-lg"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@Alkhairat.7Wisata" target="_blank" class="w-10 h-10 rounded-full bg-white/10 hover:bg-red-600 text-white flex items-center justify-center transition" title="YouTube">
+                            <i class="fa-brands fa-youtube text-lg"></i>
+                        </a>
+                    </div>
+                    <p class="text-xs text-gray-400">WhatsApp Center: <strong class="text-white">0812-5533-5077</strong></p>
+                </div>
+            </div>
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-400 gap-2">
+                <p>&copy; 2026 PT. Al Khairat Tour Travel Indonesia. Hak Cipta Dilindungi.</p>
+                <p>Lebih Nyaman Menuju Baitullah</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE BOOKING MODAL (PEMESANAN LENGKAP)                         -->
+    <!-- ===================================================================== -->
+    <div id="booking-modal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-brand-gold/30 transform transition-all">
+            <!-- Modal Header -->
+            <div class="bg-gradient-to-r from-brand-brownDark to-brand-brown px-6 py-5 flex items-center justify-between text-white">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-brand-gold/20 border border-brand-gold flex items-center justify-center text-brand-gold">
+                        <i class="fa-solid fa-kaaba"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg">Formulir Pemesanan Seat</h3>
+                        <p class="text-xs text-brand-goldLight">Al Khairat Tour Travel Umroh & Haji</p>
+                    </div>
+                </div>
+                <button onclick="closeBookingModal()" class="text-gray-300 hover:text-white p-2 rounded-lg">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Modal Form Body -->
+            <form id="booking-form" onsubmit="submitBooking(event)" class="p-6 space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Pilihan Paket Ibadah</label>
+                    <select id="book-package" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-brand-gold text-sm font-medium bg-brand-cream">
+                        <option value="Umroh Spesial Penuh Berkah (12 Hari)">Umroh Spesial Penuh Berkah (12 Hari)</option>
+                        <option value="Umroh Plus Wisata Halal Turki (15 Hari)">Umroh Plus Wisata Halal Turki (15 Hari)</option>
+                        <option value="Pendaftaran Haji Plus Resmi">Pendaftaran Haji Plus Resmi Kemenag RI</option>
+                        <option value="Umroh Spesial Ramadhan">Umroh Spesial Ramadhan</option>
+                        <option value="Umroh Private Keluarga VIP (GMC)">Umroh Private Keluarga VIP (Mobil GMC)</option>
+                        <option value="Umroh Awal Tahun & Musim Sejuk (9 Hari)">Umroh Awal Tahun & Musim Sejuk (9 Hari)</option>
+                        <option value="Umroh Reguler / Konsultasi Paket">Konsultasi Paket Lainnya</option>
+                    </select>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Nama Lengkap Jama'ah</label>
+                        <input type="text" id="book-name" required placeholder="Contoh: H. Ahmad Fauzi" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-gold text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 uppercase mb-1">No. WhatsApp Aktif</label>
+                        <input type="tel" id="book-phone" required placeholder="0812xxxxxxxx" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-gold text-sm">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Jumlah Jama'ah</label>
+                        <input type="number" id="book-pax" min="1" max="50" value="1" required class="w-full px-4 py-2.5 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-gold text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Tipe Kamar</label>
+                        <select id="book-room" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-gold text-sm">
+                            <option value="Quad (Sekamar Ber-4)">Quad (Sekamar Ber-4)</option>
+                            <option value="Triple (Sekamar Ber-3)">Triple (Sekamar Ber-3)</option>
+                            <option value="Double (Sekamar Ber-2)">Double (Sekamar Ber-2)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Domisili Kota & Catatan Tambahan</label>
+                    <textarea id="book-notes" rows="2" placeholder="Contoh: Domisili Samarinda, rencana berangkat bersama orang tua..." class="w-full px-4 py-2.5 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-gold text-sm"></textarea>
+                </div>
+
+                <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-xs text-amber-900 flex items-start gap-2.5">
+                    <i class="fa-solid fa-circle-info text-brand-goldDark mt-0.5"></i>
+                    <span>Setelah klik tombol di bawah, ringkasan pendaftaran Anda akan dibuat dan langsung diteruskan ke WhatsApp Admin Resmi <strong>0812-5533-5077</strong> untuk pengecekan seat & invoice DP.</span>
+                </div>
+
+                <button type="submit" class="w-full bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white font-bold py-3.5 rounded-xl shadow-lg flex items-center justify-center gap-2 transition">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Kirim Pemesanan ke Admin WhatsApp</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- FLOATING LIVE CHAT KONSULTASI WIDGET                                  -->
+    <!-- ===================================================================== -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col items-end">
+        <!-- Chat Window -->
+        <div id="chat-widget-box" class="hidden mb-3 w-[340px] sm:w-[380px] bg-white rounded-3xl shadow-2xl border border-brand-gold/40 overflow-hidden flex flex-col">
+            <!-- Chat Header -->
+            <div class="bg-gradient-to-r from-brand-brownDark to-brand-brown p-4 text-white flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="relative">
+                        <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-brand-goldDark font-bold border-2 border-brand-gold">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+                        <span class="absolute bottom-0 right-0 w-3 h-3 bg-green-400 border-2 border-brand-brownDark rounded-full"></span>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm">Konsultasi Al Khairat Tour</h4>
+                        <p class="text-[11px] text-brand-goldLight">Admin Online • Siap Membantu</p>
+                    </div>
+                </div>
+                <button onclick="toggleChatWidget(false)" class="text-gray-300 hover:text-white p-1.5">
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+            </div>
+
+            <!-- Chat Messages Area -->
+            <div id="chat-messages" class="p-4 h-72 overflow-y-auto space-y-3 bg-brand-cream text-sm">
+                <div class="bg-white p-3.5 rounded-2xl rounded-tl-none shadow-sm border border-gray-100 text-gray-800">
+                    <p class="font-semibold text-brand-brownDark text-xs mb-1">Admin Al Khairat Tour</p>
+                    <p>Assalamu'alaikum Warahmatullahi Wabarakatuh! Selamat datang di <strong>Al Khairat Tour Travel</strong>. Ada yang bisa kami bantu terkait rencana Umroh atau Haji Plus Anda?</p>
+                </div>
+            </div>
+
+            <!-- Quick Question Chips -->
+            <div class="px-3 py-2.5 bg-gray-50 border-t border-gray-100 flex gap-2 overflow-x-auto no-scrollbar">
+                <button onclick="sendQuickReply('Berapa harga paket Umroh terbaru?')" class="shrink-0 text-xs font-medium bg-white border border-brand-gold/40 hover:bg-brand-gold/10 text-brand-brownDark px-3 py-1.5 rounded-full transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-tags text-brand-goldDark"></i> Harga Paket
+                </button>
+                <button onclick="sendQuickReply('Apa saja syarat pendaftaran Umroh?')" class="shrink-0 text-xs font-medium bg-white border border-brand-gold/40 hover:bg-brand-gold/10 text-brand-brownDark px-3 py-1.5 rounded-full transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-file-circle-check text-brand-goldDark"></i> Syarat Daftar
+                </button>
+                <button onclick="sendQuickReply('Dimana lokasi kantor Al Khairat Tour?')" class="shrink-0 text-xs font-medium bg-white border border-brand-gold/40 hover:bg-brand-gold/10 text-brand-brownDark px-3 py-1.5 rounded-full transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-location-dot text-brand-goldDark"></i> Alamat Kantor
+                </button>
+            </div>
+
+            <!-- Chat Input -->
+            <form onsubmit="handleChatSubmit(event)" class="p-3 bg-white border-t border-gray-200 flex items-center gap-2">
+                <input type="text" id="chat-input" placeholder="Tulis pertanyaan konsultasi..." class="flex-1 px-3.5 py-2 rounded-full bg-gray-100 focus:bg-white focus:ring-2 focus:ring-brand-gold focus:outline-none text-sm">
+                <button type="submit" class="w-10 h-10 rounded-full bg-brand-brownDark hover:bg-brand-goldDark text-white flex items-center justify-center transition shrink-0">
+                    <i class="fa-solid fa-paper-plane text-xs"></i>
+                </button>
+            </form>
+        </div>
+
+        <!-- Floating Trigger Button -->
+        <button onclick="toggleChatWidget()" class="group flex items-center gap-3 bg-gradient-to-r from-brand-brownDark to-brand-brown hover:from-brand-goldDark hover:to-brand-gold text-white px-5 py-3.5 rounded-full shadow-2xl border-2 border-brand-gold transition duration-300">
+            <span class="relative flex h-3 w-3">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+            </span>
+            <span class="font-semibold text-sm">Chat Konsultasi</span>
+            <i class="fa-solid fa-comments text-brand-gold group-hover:text-white text-lg"></i>
+        </button>
+    </div>
+
+    <!-- Custom Toast Notification (Replaces alert()) -->
+    <div id="toast-notification" class="fixed top-24 right-5 z-50 hidden bg-brand-brownDark text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-brand-gold flex items-center gap-3 text-sm">
+        <i class="fa-solid fa-circle-check text-brand-gold text-lg"></i>
+        <span id="toast-message">Pesan berhasil disalin!</span>
+    </div>
+
+    <!-- JAVASCRIPT INTERACTIVITY -->
+    <script>
+        // Admin Official Phone Number from Reference Images (0812-5533-5077)
+        const ADMIN_WA_NUMBER = "6281255335077";
+
+        // 1. Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 2. Package Filtering Logic
+        function filterPackages(category) {
+            const cards = document.querySelectorAll('.package-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-brand-brownDark', 'text-white');
+                btn.classList.add('bg-white', 'text-gray-700');
+            });
+            event.target.classList.remove('bg-white', 'text-gray-700');
+            event.target.classList.add('bg-brand-brownDark', 'text-white');
+
+            cards.forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // 3. Booking Modal Controls
+        const bookingModal = document.getElementById('booking-modal');
+        const bookPackageSelect = document.getElementById('book-package');
+
+        function openBookingModal(packageName) {
+            if (packageName) {
+                // Match or add option dynamically
+                let found = false;
+                for (let i = 0; i < bookPackageSelect.options.length; i++) {
+                    if (bookPackageSelect.options[i].value === packageName) {
+                        bookPackageSelect.selectedIndex = i;
+                        found = true;
+                        break;
+                    }
+                }
+                if (!found) {
+                    const opt = new Option(packageName, packageName, true, true);
+                    bookPackageSelect.add(opt);
+                }
+            }
+            bookingModal.classList.remove('hidden');
+        }
+
+        function closeBookingModal() {
+            bookingModal.classList.add('hidden');
+        }
+
+        // 4. Submit Booking Form -> Redirects cleanly to Official WhatsApp Admin with clean, executive formatting
+        function submitBooking(e) {
+            e.preventDefault();
+            const pkg = document.getElementById('book-package').value;
+            const name = document.getElementById('book-name').value.trim();
+            const phone = document.getElementById('book-phone').value.trim();
+            const pax = document.getElementById('book-pax').value;
+            const room = document.getElementById('book-room').value;
+            const notes = document.getElementById('book-notes').value.trim() || "Tidak ada catatan khusus";
+
+            // Clean, structured WhatsApp message without garbled/broken emoji encoding
+            const waMessage = [
+                "*FORMULIR PEMESANAN & KONSULTASI*",
+                "*PT. AL KHAIRAT TOUR TRAVEL*",
+                "----------------------------------------",
+                "Assalamu'alaikum Warahmatullahi Wabarakatuh Admin,",
+                "Saya ingin mendaftar / menanyakan ketersediaan seat dengan rincian berikut:",
+                "",
+                `▪ *Paket Pilihan :* ${pkg}`,
+                `▪ *Nama Jama'ah :* ${name}`,
+                `▪ *No. WhatsApp  :* ${phone}`,
+                `▪ *Jumlah Pax    :* ${pax} Orang`,
+                `▪ *Tipe Kamar    :* ${room}`,
+                `▪ *Catatan       :* ${notes}`,
+                "----------------------------------------",
+                "Mohon informasi ketersediaan seat, jadwal keberangkatan, dan rincian administrasinya. Jazakumullahu Khairan."
+            ].join("\n");
+
+            const waUrl = `https://api.whatsapp.com/send?phone=${ADMIN_WA_NUMBER}&text=${encodeURIComponent(waMessage)}`;
+            showToast("Membuka WhatsApp Admin Resmi...");
+            closeBookingModal();
+            window.open(waUrl, '_blank');
+        }
+
+        // 5. Live Chat Konsultasi Logic
+        const chatWidgetBox = document.getElementById('chat-widget-box');
+        const chatMessages = document.getElementById('chat-messages');
+        const chatInput = document.getElementById('chat-input');
+
+        function toggleChatWidget(forceOpen = null) {
+            if (forceOpen === true) {
+                chatWidgetBox.classList.remove('hidden');
+            } else if (forceOpen === false) {
+                chatWidgetBox.classList.add('hidden');
+            } else {
+                chatWidgetBox.classList.toggle('hidden');
+            }
+        }
+
+        function askPackageInChat(packageName) {
+            toggleChatWidget(true);
+            sendQuickReply(`Assalamu'alaikum, saya ingin tanya detail jadwal & fasilitas untuk ${packageName}.`);
+        }
+
+        function sendQuickReply(text) {
+            appendUserMessage(text);
+            generateBotResponse(text);
+        }
+
+        function handleChatSubmit(e) {
+            e.preventDefault();
+            const text = chatInput.value.trim();
+            if (!text) return;
+            appendUserMessage(text);
+            chatInput.value = '';
+            generateBotResponse(text);
+        }
+
+        function appendUserMessage(text) {
+            const div = document.createElement('div');
+            div.className = "bg-brand-brownDark text-white p-3.5 rounded-2xl rounded-tr-none shadow-sm ml-8 text-sm";
+            div.textContent = text;
+            chatMessages.appendChild(div);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        function generateBotResponse(userText) {
+            const lower = userText.toLowerCase();
+            let reply = "";
+
+            if (lower.includes("harga") || lower.includes("biaya") || lower.includes("paket")) {
+                reply = "Untuk paket Umroh 2026 mulai dari <strong>Rp 29,9 Juta</strong> (9 Hari), Umroh Spesial <strong>Rp 32,5 Juta</strong> (12 Hari), dan Umroh + Turki <strong>Rp 41,9 Juta</strong>. Sudah termasuk tiket pesawat, hotel, visa, makan 3x, & perlengkapan!";
+            } else if (lower.includes("syarat") || lower.includes("daftar")) {
+                reply = "Syarat pendaftaran mudah: 1) Paspor aktif minimal 7 bulan, 2) KTP & KK, 3) Buku Nikah (bagi suami-istri), 4) DP booking seat mulai Rp 5 Juta.";
+            } else if (lower.includes("alamat") || lower.includes("kantor") || lower.includes("lokasi")) {
+                reply = "Kantor Pusat kami berlokasi di <strong>Jl. Lambung Mangkurat No. 29, Kel. Pelita, Kota Samarinda, Kalimantan Timur</strong>.";
+            } else {
+                reply = "Terima kasih atas pertanyaannya! Untuk konsultasi langsung dengan staf konsultan kami, silakan klik tombol WhatsApp di bawah ini agar terhubung ke <strong>0812-5533-5077</strong>.";
+            }
+
+            setTimeout(() => {
+                const directWaText = [
+                    "*KONSULTASI VIA WEBSITE AL KHAIRAT TOUR*",
+                    "----------------------------------------",
+                    "Assalamu'alaikum Admin,",
+                    `Saya ingin berkonsultasi mengenai: _"${userText}"_`,
+                    "----------------------------------------",
+                    "Mohon bantuannya. Terima kasih."
+                ].join("\n");
+
+                const botDiv = document.createElement('div');
+                botDiv.className = "bg-white p-3.5 rounded-2xl rounded-tl-none shadow-sm border border-gray-100 text-gray-800 mr-4 space-y-2.5";
+                botDiv.innerHTML = `
+                    <p class="font-bold text-brand-brownDark text-xs flex items-center gap-1.5">
+                        <i class="fa-solid fa-circle-check text-brand-goldDark"></i> Admin Al Khairat Tour
+                    </p>
+                    <p class="leading-relaxed text-gray-700">${reply}</p>
+                    <a href="https://api.whatsapp.com/send?phone=${ADMIN_WA_NUMBER}&text=${encodeURIComponent(directWaText)}" target="_blank" 
+                       class="inline-flex items-center gap-2 text-xs font-bold text-white bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 px-3.5 py-2 rounded-xl shadow-sm transition mt-1">
+                        <i class="fa-brands fa-whatsapp text-sm"></i> Lanjut Chat Langsung di WhatsApp
+                    </a>
+                `;
+                chatMessages.appendChild(botDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }, 450);
+        }
+
+        // 6. Copy Phone Number Utility (Using execCommand fallback)
+        function copyPhoneNumber() {
+            const tempInput = document.createElement("input");
+            tempInput.value = "0812-5533-5077";
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+            showToast("Nomor WhatsApp Admin (0812-5533-5077) disalin!");
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast-notification');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+    </script>
+</body>
+</html>
